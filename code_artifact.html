@@ -1,0 +1,2190 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ふわふわ肉球喫茶 | 蓬蓬肉球喫茶店 (=^･ω･^=)</title>
+  <!-- Favicon using exact recreated cat.svg -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 230'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%23F9B2CB'/%3E%3Cstop offset='100%25' stop-color='%23E67FA8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cellipse cx='140' cy='198' rx='108' ry='18' fill='%23F5DAE3' opacity='0.8'/%3E%3Cpath d='M72 118 C64 96 64 56 76 48 C86 42 104 58 114 68 C128 63 152 63 166 68 C176 58 194 42 204 48 C216 56 216 96 208 118 C222 140 214 176 178 186 L102 186 C66 176 58 140 72 118 Z' fill='%23FDE3EC' stroke='%239E5F73' stroke-width='5.5' stroke-linejoin='round'/%3E%3Cpolygon points='82,66 86,96 106,80' fill='%23F7B2C4'/%3E%3Cpolygon points='198,66 194,96 174,80' fill='%23F7B2C4'/%3E%3Cpath d='M122 65 Q130 78 136 64 Z' fill='%23E8A6B8'/%3E%3Cpath d='M144 64 Q150 78 158 65 Z' fill='%23E8A6B8'/%3E%3Cellipse cx='109' cy='126' rx='5.5' ry='8.5' fill='%237A4A5A'/%3E%3Cellipse cx='171' cy='126' rx='5.5' ry='8.5' fill='%237A4A5A'/%3E%3Cellipse cx='90' cy='140' rx='12' ry='6.2' fill='%23F9BAC9'/%3E%3Cellipse cx='190' cy='140' rx='12' ry='6.2' fill='%23F9BAC9'/%3E%3Cpolygon points='134,132 146,132 140,138' fill='%23DF8BA6'/%3E%3Cpath d='M127 142 Q133 149 140 139 Q147 149 153 142' fill='none' stroke='%237A4A5A' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M104 152 L176 152 L170 192 Q140 202 110 192 Z' fill='url(%23g)' stroke='%239E5F73' stroke-width='4.5'/%3E%3Cellipse cx='140' cy='152' rx='36' ry='9.5' fill='%23FFE9F0' stroke='%239E5F73' stroke-width='4.5'/%3E%3Cpath d='M140 166 C131 173 131 182 140 189 C149 182 149 173 140 166 Z' fill='%23FFFFFF'/%3E%3C/svg%3E">
+  <!-- Cute Japanese Rounded Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+  <style>
+    /* ============================================
+       100% SELF-CONTAINED VANILLA CSS
+       Works offline / downloaded without any CDN
+    ============================================ */
+    :root {
+      --pink-50: #fff6fa;
+      --pink-100: #ffe8f1;
+      --pink-200: #ffd1e3;
+      --pink-300: #ffb0cf;
+      --pink-400: #ff85b5;
+      --pink-500: #ec5b93;
+      --pink-600: #d6427d;
+      --cocoa: #6e4555;
+      --cocoa-soft: #9c6f80;
+      --white: #ffffff;
+      --radius-lg: 28px;
+      --radius-md: 20px;
+      --radius-pill: 9999px;
+      --shadow-jelly: 0 14px 32px rgba(255, 130, 176, 0.2), inset 0 3px 10px rgba(255, 255, 255, 0.95), inset 0 -4px 10px rgba(255, 176, 208, 0.28);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: 'Zen Maru Gothic', 'Fredoka', -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", sans-serif;
+      color: var(--cocoa);
+      background:
+        radial-gradient(circle at 12% 18%, rgba(255, 198, 222, 0.85) 0%, transparent 42%),
+        radial-gradient(circle at 88% 12%, rgba(227, 204, 255, 0.72) 0%, transparent 40%),
+        radial-gradient(circle at 80% 82%, rgba(184, 240, 226, 0.55) 0%, transparent 44%),
+        radial-gradient(circle at 18% 85%, rgba(255, 222, 236, 0.9) 0%, transparent 46%),
+        linear-gradient(135deg, #fff6fa 0%, #ffe8f1 48%, #fff1f7 100%);
+      background-attachment: fixed;
+      min-height: 100vh;
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    img, svg, iframe {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Hidden SVG sprite container */
+    .svg-sprite {
+      position: absolute;
+      width: 0;
+      height: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    /* Floating Background Bubbles */
+    .bg-bubbles {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 0;
+    }
+    .bubble {
+      position: absolute;
+      border-radius: 9999px;
+      background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.92), rgba(255, 182, 207, 0.25) 60%, rgba(255, 255, 255, 0.08));
+      border: 1.5px solid rgba(255, 255, 255, 0.78);
+      box-shadow: inset 0 4px 12px rgba(255, 255, 255, 0.85), 0 8px 20px rgba(255, 138, 182, 0.14);
+      animation: floatUp linear infinite;
+    }
+    @keyframes floatUp {
+      0% { transform: translateY(110vh) scale(0.85) rotate(0deg); opacity: 0; }
+      15% { opacity: 0.75; }
+      85% { opacity: 0.65; }
+      100% { transform: translateY(-20vh) scale(1.1) rotate(360deg); opacity: 0; }
+    }
+
+    /* ============================================
+       JELLY GLASSMORPHISM COMPONENTS
+    ============================================ */
+    .jelly-card {
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.78), rgba(255, 232, 242, 0.52));
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 2px solid rgba(255, 255, 255, 0.9);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-jelly);
+      position: relative;
+      transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.28s ease;
+    }
+    .jelly-card::before {
+      content: "";
+      position: absolute;
+      top: 8px;
+      left: 20px;
+      right: 20px;
+      height: 14px;
+      border-radius: 9999px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0));
+      pointer-events: none;
+    }
+    .jelly-hover:hover {
+      transform: translateY(-5px) scale(1.015);
+      box-shadow:
+        0 20px 38px rgba(255, 120, 170, 0.26),
+        inset 0 4px 12px rgba(255, 255, 255, 0.98),
+        inset 0 -5px 12px rgba(255, 165, 202, 0.35);
+    }
+
+    .jelly-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(180deg, #ffbdd6 0%, #ff85b5 100%);
+      color: #fff;
+      border: 2px solid rgba(255, 255, 255, 0.94);
+      border-radius: var(--radius-pill);
+      padding: 12px 24px;
+      font-weight: 800;
+      font-size: 0.95rem;
+      box-shadow:
+        0 8px 18px rgba(255, 111, 165, 0.35),
+        inset 0 3px 6px rgba(255, 255, 255, 0.78),
+        inset 0 -3px 6px rgba(214, 72, 128, 0.28);
+      text-shadow: 0 1px 2px rgba(180, 50, 100, 0.35);
+      cursor: pointer;
+      transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.2s ease;
+    }
+    .jelly-btn:hover {
+      transform: translateY(-2px) scale(1.03);
+      filter: brightness(1.04);
+    }
+    .jelly-btn:active {
+      transform: scale(0.95);
+    }
+
+    .jelly-btn-soft {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.95) 0%, rgba(255, 228, 239, 0.82) 100%);
+      color: var(--cocoa);
+      border: 2px solid rgba(255, 255, 255, 0.96);
+      border-radius: var(--radius-pill);
+      padding: 10px 18px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      box-shadow: 0 6px 14px rgba(255, 140, 184, 0.18), inset 0 2px 5px rgba(255, 255, 255, 0.95);
+      cursor: pointer;
+      transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), background 0.2s ease;
+    }
+    .jelly-btn-soft:hover {
+      transform: translateY(-2px);
+      background: linear-gradient(180deg, #ffffff 0%, #ffdbe9 100%);
+    }
+    .jelly-btn-soft:active {
+      transform: scale(0.95);
+    }
+
+    .pill-active {
+      background: linear-gradient(180deg, #ffb4d1 0%, #ff79ad 100%) !important;
+      color: #fff !important;
+      box-shadow: 0 6px 16px rgba(255, 111, 165, 0.36), inset 0 2px 5px rgba(255, 255, 255, 0.85) !important;
+    }
+
+    .jelly-input {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.85);
+      border: 2px solid rgba(255, 255, 255, 0.96);
+      border-radius: 16px;
+      padding: 10px 14px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--cocoa);
+      box-shadow: inset 0 2px 6px rgba(255, 140, 184, 0.15);
+      transition: all 0.2s ease;
+    }
+    .jelly-input:focus {
+      outline: none;
+      border-color: #ff9ec2;
+      background: #fff;
+      box-shadow: 0 0 0 4px rgba(255, 174, 206, 0.35);
+    }
+
+    /* ============================================
+       HEADER & NAVIGATION
+    ============================================ */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 245, 249, 0.82);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 2px solid rgba(255, 255, 255, 0.9);
+      box-shadow: 0 8px 24px rgba(255, 138, 182, 0.16);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      height: 74px;
+    }
+    .brand-btn {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      text-align: left;
+      flex-shrink: 0;
+    }
+    .brand-logo-box {
+      width: 48px;
+      height: 48px;
+      border-radius: 16px;
+      background: linear-gradient(145deg, #ffffff, #ffe8f1);
+      border: 2px solid #fff;
+      box-shadow: 0 4px 12px rgba(255, 130, 176, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2px;
+      transition: transform 0.25s ease;
+    }
+    .brand-btn:hover .brand-logo-box {
+      transform: scale(1.08);
+    }
+    .brand-title {
+      font-size: 1.05rem;
+      font-weight: 900;
+      color: var(--pink-500);
+      line-height: 1.15;
+    }
+    .brand-sub {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--cocoa-soft);
+    }
+
+    /* Desktop Nav Pills */
+    .desktop-nav {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      background: rgba(255, 255, 255, 0.55);
+      border: 1.5px solid rgba(255, 255, 255, 0.9);
+      border-radius: var(--radius-pill);
+      padding: 4px;
+    }
+    .nav-pill {
+      background: transparent;
+      border: none;
+      border-radius: var(--radius-pill);
+      padding: 8px 14px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--cocoa);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+    }
+    .nav-pill:hover {
+      background: rgba(255, 255, 255, 0.8);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .lang-group {
+      display: flex;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.65);
+      border: 1.5px solid #fff;
+      border-radius: var(--radius-pill);
+      padding: 3px;
+    }
+    .lang-btn {
+      background: transparent;
+      border: none;
+      border-radius: var(--radius-pill);
+      padding: 4px 9px;
+      font-size: 0.74rem;
+      font-weight: 900;
+      color: var(--cocoa);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .tray-badge {
+      background: var(--pink-400);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 900;
+      border-radius: 9999px;
+      padding: 1px 7px;
+      min-width: 20px;
+      text-align: center;
+    }
+    .cursor-toggle-btn {
+      padding: 7px 12px;
+      font-size: 0.76rem;
+      color: var(--pink-500);
+      white-space: nowrap;
+    }
+
+    .hamburger-btn {
+      display: none;
+      width: 42px;
+      height: 42px;
+      padding: 0;
+      font-size: 1.2rem;
+      color: var(--pink-500);
+    }
+
+    /* Mobile Drawer */
+    .mobile-drawer {
+      display: none;
+      background: rgba(255, 248, 251, 0.96);
+      backdrop-filter: blur(20px);
+      border-top: 2px solid rgba(255, 255, 255, 0.9);
+      padding: 16px 20px 22px;
+      box-shadow: 0 14px 28px rgba(255, 130, 176, 0.18);
+    }
+    .mobile-drawer.open {
+      display: block;
+    }
+    .mobile-nav-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .mobile-drawer-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 12px;
+      border-top: 1.5px dashed rgba(255, 158, 194, 0.45);
+    }
+
+    /* ============================================
+       MAIN & STRICT SPA PAGE SWITCHING
+    ============================================ */
+    main {
+      position: relative;
+      z-index: 10;
+      padding: 28px 0 96px;
+    }
+
+    .page-section {
+      display: none;
+    }
+    .page-section.active {
+      display: block;
+      animation: pageFadeIn 0.38s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes pageFadeIn {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .section-stack > * + * {
+      margin-top: 28px;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 8px;
+    }
+    .section-heading h2 {
+      font-size: clamp(1.65rem, 3.5vw, 2.3rem);
+      font-weight: 900;
+      color: var(--pink-500);
+      margin-bottom: 6px;
+    }
+    .section-heading p {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--cocoa-soft);
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    /* ============================================
+       GRID UTILITIES (Mobile 1 -> Tablet 2 -> Desktop 3)
+    ============================================ */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    /* ============================================
+       PAGE 1: HOME
+    ============================================ */
+    .marquee-card {
+      padding: 10px 18px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      overflow: hidden;
+    }
+    .news-badge {
+      flex-shrink: 0;
+      background: linear-gradient(90deg, #ff85b5, #ffa6c9);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 900;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      box-shadow: 0 3px 8px rgba(255, 111, 165, 0.25);
+    }
+    .marquee-wrap {
+      overflow: hidden;
+      white-space: nowrap;
+      width: 100%;
+    }
+    .marquee-track {
+      display: inline-block;
+      padding-left: 100%;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--pink-600);
+      animation: marqueeScroll 26s linear infinite;
+    }
+    .marquee-wrap:hover .marquee-track {
+      animation-play-state: paused;
+    }
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-100%); }
+    }
+
+    .hero-card {
+      padding: 40px 36px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 32px;
+      align-items: center;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fff;
+      border-radius: 9999px;
+      padding: 6px 16px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--pink-500);
+      margin-bottom: 14px;
+      box-shadow: 0 4px 10px rgba(255, 130, 176, 0.14);
+    }
+    .hero-title-main {
+      font-size: clamp(1.9rem, 4vw, 3rem);
+      font-weight: 900;
+      color: var(--pink-500);
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+    .hero-title-sub {
+      font-size: clamp(1.15rem, 2.4vw, 1.65rem);
+      font-weight: 800;
+      color: var(--cocoa);
+      line-height: 1.35;
+      margin-bottom: 14px;
+    }
+    .hero-desc {
+      font-size: 0.96rem;
+      color: var(--cocoa-soft);
+      font-weight: 600;
+      margin-bottom: 24px;
+      max-width: 560px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .hero-logo-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .hero-logo-circle {
+      width: min(290px, 72vw);
+      aspect-ratio: 1 / 1;
+      border-radius: 9999px;
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.95), rgba(255, 224, 236, 0.78));
+      border: 4px solid #fff;
+      box-shadow: 0 18px 40px rgba(255, 120, 170, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      animation: floatBob 3.8s ease-in-out infinite;
+    }
+    @keyframes floatBob {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    /* Widgets */
+    .widget-card {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .widget-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .widget-head h3 {
+      font-size: 1.08rem;
+      font-weight: 900;
+      color: var(--pink-500);
+    }
+    .widget-chip {
+      font-size: 0.72rem;
+      font-weight: 800;
+      background: rgba(255, 255, 255, 0.85);
+      color: var(--pink-500);
+      border: 1.5px solid #fff;
+      border-radius: 9999px;
+      padding: 4px 10px;
+    }
+    .counter-digits {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 6px 0;
+    }
+    .counter-digit {
+      background: linear-gradient(180deg, #fff9fc 0%, #ffd6e6 100%);
+      border: 2px solid #fff;
+      box-shadow: inset 0 2px 5px rgba(255, 111, 165, 0.25), 0 4px 10px rgba(255, 130, 176, 0.18);
+      color: #e6548f;
+      border-radius: 12px;
+      min-width: 36px;
+      height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 1.3rem;
+    }
+    .player-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: rgba(255, 255, 255, 0.65);
+      border: 1.5px solid #fff;
+      border-radius: 18px;
+      padding: 12px;
+    }
+    .play-circle-btn {
+      width: 46px;
+      height: 46px;
+      padding: 0;
+      flex-shrink: 0;
+      font-size: 1.05rem;
+    }
+    .player-meta {
+      flex: 1;
+      min-width: 0;
+    }
+    .track-title {
+      font-size: 0.88rem;
+      font-weight: 900;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .track-sub {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--cocoa-soft);
+    }
+    .vol-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.76rem;
+      font-weight: 800;
+      color: var(--cocoa-soft);
+    }
+    .vol-row input[type="range"] {
+      flex: 1;
+      accent-color: #ff7aa8;
+    }
+
+    .highlight-card {
+      padding: 20px;
+      text-align: left;
+      border: 2px solid rgba(255, 255, 255, 0.9);
+      cursor: pointer;
+    }
+    .highlight-card .emoji {
+      font-size: 2rem;
+      margin-bottom: 8px;
+    }
+    .highlight-card h3 {
+      font-size: 1rem;
+      font-weight: 900;
+      color: var(--pink-500);
+      margin-bottom: 4px;
+    }
+    .highlight-card p {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--cocoa-soft);
+    }
+
+    /* ============================================
+       FILTER / TAB BAR
+    ============================================ */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    /* ============================================
+       PAGE 2: CATS & PAGE 3: MENU
+    ============================================ */
+    .cat-card, .menu-card {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .cat-card {
+      text-align: center;
+    }
+    .cat-avatar-wrap {
+      width: 122px;
+      height: 122px;
+      margin: 0 auto;
+      border-radius: 9999px;
+      background: rgba(255, 255, 255, 0.8);
+      border: 4px solid #fff;
+      box-shadow: inset 0 2px 10px rgba(255, 130, 176, 0.16);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .cat-name {
+      font-size: 1.2rem;
+      font-weight: 900;
+      color: var(--pink-500);
+    }
+    .cat-breed {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--cocoa-soft);
+    }
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+    }
+    .soft-tag {
+      font-size: 0.72rem;
+      font-weight: 800;
+      background: rgba(255, 224, 236, 0.9);
+      color: var(--pink-600);
+      border: 1.5px solid #fff;
+      border-radius: 9999px;
+      padding: 3px 10px;
+    }
+    .menu-card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+    }
+    .menu-icon-box {
+      width: 58px;
+      height: 58px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.85);
+      border: 2px solid #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.85rem;
+    }
+    .menu-card h3 {
+      font-size: 1.08rem;
+      font-weight: 900;
+    }
+    .menu-card p {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--cocoa-soft);
+      flex: 1;
+    }
+    .menu-card-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 8px;
+    }
+    .price-text {
+      font-size: 1.15rem;
+      font-weight: 900;
+      color: var(--pink-500);
+    }
+
+    /* ============================================
+       PAGE 4: MEDIA & RETRO TV
+    ============================================ */
+    .retro-tv {
+      max-width: 860px;
+      margin: 0 auto;
+      background: linear-gradient(145deg, #ffd1e2, #ffa6c9);
+      border: 4px solid #fff;
+      border-radius: 32px;
+      padding: 20px;
+      box-shadow: 0 18px 40px rgba(255, 115, 168, 0.28), inset 0 4px 10px rgba(255, 255, 255, 0.85);
+    }
+    .tv-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+      padding: 0 4px;
+      color: #fff;
+      font-weight: 900;
+      font-size: 0.85rem;
+    }
+    .tv-screen, .map-frame {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 3px solid #fff;
+      background: #ffe8f1;
+    }
+    .tv-screen iframe, .map-frame iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .mixer-card {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 26px;
+    }
+    .mixer-btn {
+      flex-direction: column;
+      padding: 18px;
+      border-radius: 22px;
+      gap: 6px;
+    }
+    .mixer-btn .emoji { font-size: 2rem; }
+    .mixer-btn .state { font-size: 0.78rem; color: var(--pink-500); font-weight: 900; }
+
+    .gallery-card {
+      padding: 18px;
+      text-align: center;
+      border: 2px solid rgba(255, 255, 255, 0.9);
+      cursor: pointer;
+    }
+    .gallery-thumb {
+      height: 140px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #ffdbe9, #fff, #e8e0ff);
+      border: 2px solid #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3.6rem;
+      margin-bottom: 12px;
+    }
+
+    /* ============================================
+       PAGE 5: ACCESS & PAGE 6: RESERVE
+    ============================================ */
+    .access-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 24px;
+      align-items: start;
+    }
+    .info-card {
+      padding: 24px;
+    }
+    .info-card h3 {
+      font-size: 1.1rem;
+      font-weight: 900;
+      color: var(--pink-500);
+      margin-bottom: 14px;
+    }
+    .info-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+    .info-list li {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+    .map-frame {
+      aspect-ratio: 4 / 3;
+    }
+
+    .form-card {
+      padding: 28px;
+    }
+    .form-card h3 {
+      font-size: 1.18rem;
+      font-weight: 900;
+      color: var(--pink-500);
+      margin-bottom: 16px;
+    }
+    .form-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .form-label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 800;
+      margin-bottom: 5px;
+      color: var(--cocoa-soft);
+    }
+    .kaomoji-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .kaomoji-chip {
+      padding: 5px 10px;
+      font-size: 0.76rem;
+    }
+    .gb-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-height: 280px;
+      overflow-y: auto;
+      padding-right: 4px;
+      margin-top: 12px;
+    }
+    .gb-item {
+      background: rgba(255, 255, 255, 0.78);
+      border: 1.5px solid #fff;
+      border-radius: 16px;
+      padding: 12px 14px;
+    }
+    .gb-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.76rem;
+      font-weight: 900;
+      color: var(--pink-500);
+      margin-bottom: 4px;
+    }
+    .gb-msg {
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+
+    /* ============================================
+       MINI FLOATING MUSIC BAR, FOOTER, MODALS, TOAST
+    ============================================ */
+    .mini-player {
+      position: fixed;
+      bottom: 16px;
+      right: 16px;
+      z-index: 40;
+      padding: 8px 14px 8px 8px;
+      border-radius: 9999px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .mini-player .play-circle-btn {
+      width: 36px;
+      height: 36px;
+      font-size: 0.85rem;
+    }
+    .mini-text {
+      font-size: 0.72rem;
+      line-height: 1.2;
+      font-weight: 800;
+    }
+    .mini-text strong {
+      color: var(--pink-500);
+      display: block;
+    }
+
+    .site-footer {
+      position: relative;
+      z-index: 10;
+      padding: 0 20px 36px;
+      text-align: center;
+    }
+    .footer-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--cocoa-soft);
+    }
+    .footer-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.88);
+      border: 2px solid #fff;
+      padding: 2px;
+      flex-shrink: 0;
+    }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      background: rgba(110, 69, 85, 0.28);
+      backdrop-filter: blur(5px);
+      padding: 20px;
+    }
+    .modal-backdrop.open {
+      display: flex;
+    }
+    .modal-box {
+      width: 100%;
+      max-width: 420px;
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .modal-head h3 {
+      font-size: 1.2rem;
+      font-weight: 900;
+      color: var(--pink-500);
+    }
+    .tray-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-height: 240px;
+      overflow-y: auto;
+    }
+    .tray-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(255, 255, 255, 0.8);
+      border: 1.5px solid #fff;
+      border-radius: 14px;
+      padding: 9px 12px;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+    .tray-total-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 2px solid rgba(255, 255, 255, 0.9);
+      padding-top: 12px;
+      font-weight: 900;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      top: 90px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 100;
+      display: none;
+      padding: 12px 24px;
+      border-radius: 9999px;
+      font-size: 0.88rem;
+      font-weight: 900;
+      color: var(--pink-600);
+      white-space: nowrap;
+      max-width: 92vw;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .toast.show {
+      display: block;
+    }
+
+    /* Particle Burst */
+    .particle, .pixel-spark {
+      position: fixed;
+      pointer-events: none;
+      z-index: 9999;
+    }
+    .particle {
+      font-size: 1.4rem;
+      animation: particleBurst 1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes particleBurst {
+      0% { opacity: 1; transform: translate(-50%, -50%) scale(0.6); }
+      100% { opacity: 0; transform: translate(var(--tx), var(--ty)) scale(1.3) rotate(var(--rot)); }
+    }
+    .pixel-spark {
+      font-size: 1rem;
+      animation: pixelSpark 0.65s steps(6) forwards;
+    }
+    @keyframes pixelSpark {
+      0% { opacity: 1; transform: translate(-50%, -50%) scale(0.9); }
+      100% { opacity: 0; transform: translate(-50%, -140%) scale(1.25); }
+    }
+
+    /* ============================================
+       PIXEL CAT CURSOR (Desktop Only)
+    ============================================ */
+    body.pixel-cat-cursor,
+    body.pixel-cat-cursor * {
+      cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect x='3' y='1' width='2' height='2' fill='%239E5F73'/%3E%3Crect x='11' y='1' width='2' height='2' fill='%239E5F73'/%3E%3Crect x='2' y='3' width='1' height='7' fill='%239E5F73'/%3E%3Crect x='13' y='3' width='1' height='7' fill='%239E5F73'/%3E%3Crect x='3' y='3' width='10' height='8' fill='%23FFF5F8'/%3E%3Crect x='3' y='2' width='2' height='2' fill='%23F7B2C4'/%3E%3Crect x='11' y='2' width='2' height='2' fill='%23F7B2C4'/%3E%3Crect x='5' y='3' width='6' height='1' fill='%239E5F73'/%3E%3Crect x='3' y='10' width='10' height='2' fill='%23FDE3EC'/%3E%3Crect x='3' y='12' width='10' height='1' fill='%239E5F73'/%3E%3Crect x='5' y='6' width='1' height='2' fill='%237A4A5A'/%3E%3Crect x='10' y='6' width='1' height='2' fill='%237A4A5A'/%3E%3Crect x='4' y='8' width='2' height='1' fill='%23F9BAC9'/%3E%3Crect x='10' y='8' width='2' height='1' fill='%23F9BAC9'/%3E%3Crect x='7' y='8' width='2' height='1' fill='%23E67FA8'/%3E%3Crect x='7' y='9' width='2' height='1' fill='%239E5F73'/%3E%3C/svg%3E") 8 4, auto;
+    }
+    body.pixel-cat-cursor a,
+    body.pixel-cat-cursor button,
+    body.pixel-cat-cursor select,
+    body.pixel-cat-cursor input[type="range"] {
+      cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='34' height='34' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect x='3' y='1' width='2' height='2' fill='%239E5F73'/%3E%3Crect x='11' y='1' width='2' height='2' fill='%239E5F73'/%3E%3Crect x='2' y='3' width='1' height='7' fill='%239E5F73'/%3E%3Crect x='13' y='3' width='1' height='7' fill='%239E5F73'/%3E%3Crect x='3' y='3' width='10' height='8' fill='%23FFEBF2'/%3E%3Crect x='3' y='2' width='2' height='2' fill='%23FF9EC2'/%3E%3Crect x='11' y='2' width='2' height='2' fill='%23FF9EC2'/%3E%3Crect x='5' y='3' width='6' height='1' fill='%239E5F73'/%3E%3Crect x='3' y='10' width='10' height='2' fill='%23F9C6D8'/%3E%3Crect x='3' y='12' width='10' height='1' fill='%239E5F73'/%3E%3Crect x='4' y='6' width='2' height='1' fill='%237A4A5A'/%3E%3Crect x='10' y='6' width='1' height='2' fill='%237A4A5A'/%3E%3Crect x='4' y='8' width='2' height='1' fill='%23FF9EC2'/%3E%3Crect x='10' y='8' width='2' height='1' fill='%23FF9EC2'/%3E%3Crect x='7' y='8' width='2' height='1' fill='%23E67FA8'/%3E%3Crect x='13' y='1' width='2' height='2' fill='%23FF7AA8'/%3E%3C/svg%3E") 8 4, pointer;
+    }
+
+    @media (hover: none), (pointer: coarse) {
+      body.pixel-cat-cursor,
+      body.pixel-cat-cursor * {
+        cursor: auto !important;
+      }
+      .cursor-toggle-btn {
+        display: none !important;
+      }
+    }
+
+    /* ============================================
+       RESPONSIVE BREAKPOINTS
+    ============================================ */
+    @media (max-width: 960px) {
+      .desktop-nav,
+      .header-actions .lang-group,
+      .header-actions .cursor-toggle-btn {
+        display: none;
+      }
+      .hamburger-btn {
+        display: inline-flex;
+      }
+      .hero-grid,
+      .access-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .hero-desc {
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .hero-actions {
+        justify-content: center;
+      }
+      .grid-3, .grid-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 0 14px;
+      }
+      .header-inner {
+        height: 66px;
+      }
+      .hero-card {
+        padding: 26px 20px;
+      }
+      .grid-2, .grid-3, .grid-4 {
+        grid-template-columns: 1fr;
+      }
+      .brand-title {
+        font-size: 0.96rem;
+      }
+      .brand-sub {
+        font-size: 0.66rem;
+      }
+      .player-row {
+        flex-wrap: wrap;
+      }
+      .mini-text {
+        display: none;
+      }
+      .mini-player {
+        padding: 6px;
+      }
+    }
+  </style>
+</head>
+<body class="pixel-cat-cursor">
+
+  <!-- ==========================================
+       SINGLE OFFICIAL LOGO DEFINITION (cat.svg)
+  =========================================== -->
+  <svg class="svg-sprite" aria-hidden="true">
+    <defs>
+      <linearGradient id="catCupGrad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#F9B2CB"/>
+        <stop offset="100%" stop-color="#E67FA8"/>
+      </linearGradient>
+      <symbol id="fuwafuwaCatLogo" viewBox="0 0 280 230">
+        <!-- Soft oval shadow -->
+        <ellipse cx="140" cy="198" rx="108" ry="18" fill="#F5DAE3" opacity="0.8"/>
+        <!-- Diamond sparkles -->
+        <path d="M36 52 L41 64 L53 69 L41 74 L36 86 L31 74 L19 69 L31 64 Z" fill="none" stroke="#EAA6BC" stroke-width="2.6" stroke-linejoin="round"/>
+        <path d="M242 86 L246 95 L255 99 L246 103 L242 112 L238 103 L229 99 L238 95 Z" fill="none" stroke="#EAA6BC" stroke-width="2.6" stroke-linejoin="round"/>
+        <!-- Small open circles -->
+        <circle cx="52" cy="108" r="5" fill="none" stroke="#EAA6BC" stroke-width="2.4"/>
+        <circle cx="222" cy="48" r="5.5" fill="none" stroke="#EAA6BC" stroke-width="2.4"/>
+        <!-- Cat head & ears -->
+        <path d="M72 118 C64 96 64 56 76 48 C86 42 104 58 114 68 C128 63 152 63 166 68 C176 58 194 42 204 48 C216 56 216 96 208 118 C222 140 214 176 178 186 L102 186 C66 176 58 140 72 118 Z"
+              fill="#FDE3EC" stroke="#9E5F73" stroke-width="5.5" stroke-linejoin="round"/>
+        <!-- Inner pink triangular ears -->
+        <polygon points="82,66 86,96 106,80" fill="#F7B2C4"/>
+        <polygon points="198,66 194,96 174,80" fill="#F7B2C4"/>
+        <!-- Forehead tabby stripes -->
+        <path d="M122 65 Q130 78 136 64 Z" fill="#E8A6B8"/>
+        <path d="M144 64 Q150 78 158 65 Z" fill="#E8A6B8"/>
+        <!-- Vertical oval eyes -->
+        <ellipse cx="109" cy="126" rx="5.5" ry="8.5" fill="#7A4A5A"/>
+        <ellipse cx="171" cy="126" rx="5.5" ry="8.5" fill="#7A4A5A"/>
+        <!-- Oval blush cheeks -->
+        <ellipse cx="90" cy="140" rx="12" ry="6.2" fill="#F9BAC9"/>
+        <ellipse cx="190" cy="140" rx="12" ry="6.2" fill="#F9BAC9"/>
+        <!-- Whiskers -->
+        <line x1="62" y1="130" x2="77" y2="133" stroke="#9E5F73" stroke-width="3" stroke-linecap="round"/>
+        <line x1="60" y1="141" x2="76" y2="139" stroke="#9E5F73" stroke-width="3" stroke-linecap="round"/>
+        <line x1="218" y1="130" x2="203" y2="133" stroke="#9E5F73" stroke-width="3" stroke-linecap="round"/>
+        <line x1="220" y1="141" x2="204" y2="139" stroke="#9E5F73" stroke-width="3" stroke-linecap="round"/>
+        <!-- Nose & w-shaped mouth -->
+        <polygon points="134,132 146,132 140,138" fill="#DF8BA6"/>
+        <path d="M127 142 Q133 149 140 139 Q147 149 153 142" fill="none" stroke="#7A4A5A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Pink gradient cup -->
+        <path d="M104 152 L176 152 L170 192 Q140 202 110 192 Z" fill="url(#catCupGrad)" stroke="#9E5F73" stroke-width="4.5" stroke-linejoin="round"/>
+        <ellipse cx="140" cy="152" rx="36" ry="9.5" fill="#FFE9F0" stroke="#9E5F73" stroke-width="4.5"/>
+        <!-- Highlight reflection & white leaf emblem -->
+        <path d="M116 161 L119 185" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.88"/>
+        <path d="M140 166 C131 173 131 182 140 189 C149 182 149 173 140 166 Z" fill="#FFFFFF"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- Floating Background Bubbles -->
+  <div class="bg-bubbles" id="bgBubbles" aria-hidden="true"></div>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION
+  =========================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- Brand Logo (ONLY cat.svg) -->
+      <button type="button" onclick="navigateTo('home')" class="brand-btn">
+        <div class="brand-logo-box">
+          <svg viewBox="0 0 280 230" width="44" height="44"><use href="#fuwafuwaCatLogo"/></svg>
+        </div>
+        <div>
+          <div class="brand-title">ふわふわ肉球喫茶</div>
+          <div class="brand-sub" data-i18n="brandSub">蓬蓬肉球喫茶店 (=^･ω･^=)</div>
+        </div>
+      </button>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <button type="button" onclick="navigateTo('home')" data-nav="home" class="nav-pill pill-active" data-i18n="navHome">首頁</button>
+        <button type="button" onclick="navigateTo('cats')" data-nav="cats" class="nav-pill" data-i18n="navCats">貓咪店長</button>
+        <button type="button" onclick="navigateTo('menu')" data-nav="menu" class="nav-pill" data-i18n="navMenu">喫茶菜單</button>
+        <button type="button" onclick="navigateTo('media')" data-nav="media" class="nav-pill" data-i18n="navMedia">映像氛圍</button>
+        <button type="button" onclick="navigateTo('access')" data-nav="access" class="nav-pill" data-i18n="navAccess">店鋪資訊</button>
+        <button type="button" onclick="navigateTo('reserve')" data-nav="reserve" class="nav-pill" data-i18n="navReserve">預約留言</button>
+      </nav>
+
+      <!-- Header Right Controls -->
+      <div class="header-actions">
+        <button type="button" onclick="togglePixelCursor()" class="jelly-btn-soft cursor-toggle-btn" title="切換像素貓咪游標">
+          <span>🐾</span>
+          <span class="pixel-cursor-label">像素貓 ON</span>
+        </button>
+
+        <div class="lang-group">
+          <button type="button" onclick="setLang('zh')" data-lang-btn="zh" class="lang-btn pill-active">中</button>
+          <button type="button" onclick="setLang('en')" data-lang-btn="en" class="lang-btn">EN</button>
+          <button type="button" onclick="setLang('ja')" data-lang-btn="ja" class="lang-btn">日</button>
+        </div>
+
+        <button type="button" onclick="openTrayModal()" class="jelly-btn-soft" style="padding: 8px 12px;" aria-label="Order Tray">
+          <span>🍮</span>
+          <span id="navTrayCount" class="tray-badge">0</span>
+        </button>
+
+        <button type="button" onclick="toggleMobileMenu()" class="jelly-btn-soft hamburger-btn" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Drawer -->
+    <div id="mobileDrawer" class="mobile-drawer">
+      <div class="mobile-nav-grid">
+        <button type="button" onclick="navigateTo('home'); closeMobileMenu()" data-nav="home" class="jelly-btn-soft pill-active" data-i18n="navHome">首頁</button>
+        <button type="button" onclick="navigateTo('cats'); closeMobileMenu()" data-nav="cats" class="jelly-btn-soft" data-i18n="navCats">貓咪店長</button>
+        <button type="button" onclick="navigateTo('menu'); closeMobileMenu()" data-nav="menu" class="jelly-btn-soft" data-i18n="navMenu">喫茶菜單</button>
+        <button type="button" onclick="navigateTo('media'); closeMobileMenu()" data-nav="media" class="jelly-btn-soft" data-i18n="navMedia">映像氛圍</button>
+        <button type="button" onclick="navigateTo('access'); closeMobileMenu()" data-nav="access" class="jelly-btn-soft" data-i18n="navAccess">店鋪資訊</button>
+        <button type="button" onclick="navigateTo('reserve'); closeMobileMenu()" data-nav="reserve" class="jelly-btn-soft" data-i18n="navReserve">預約留言</button>
+      </div>
+      <div class="mobile-drawer-controls">
+        <div class="lang-group">
+          <button type="button" onclick="setLang('zh')" data-lang-btn="zh" class="lang-btn pill-active">中文</button>
+          <button type="button" onclick="setLang('en')" data-lang-btn="en" class="lang-btn">EN</button>
+          <button type="button" onclick="setLang('ja')" data-lang-btn="ja" class="lang-btn">日本語</button>
+        </div>
+        <button type="button" onclick="togglePixelCursor()" class="jelly-btn-soft cursor-toggle-btn">
+          <span>🐾</span>
+          <span class="pixel-cursor-label">像素貓 ON</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       MAIN CONTENT (6 INDEPENDENT SPA PAGES)
+  =========================================== -->
+  <main class="container">
+
+    <!-- PAGE 1: HOME (首頁) -->
+    <section id="page-home" class="page-section active section-stack">
+      <!-- Announcement Marquee -->
+      <div class="jelly-card marquee-card">
+        <span class="news-badge">NEWS ✿</span>
+        <div class="marquee-wrap">
+          <span class="marquee-track">
+            (｡･ω･｡)ﾉ♡ 歡迎來到 ふわふわ肉球喫茶！今日限定「草莓雲朵蘇打果凍」新登場 🍓 ｜ 新人貓店長「大福 (Daifuku)」本週開始見習中，快來摸摸牠 (=^･ω･^=) ｜ 營業時間：每日 11:00 - 20:30（週二公休）｜ 內用即贈可愛貓咪貼紙乙張 (ﾉ&gt;ω&lt;)ﾉ
+          </span>
+        </div>
+      </div>
+
+      <!-- Hero Section with SINGLE cat.svg logo -->
+      <div class="jelly-card hero-card">
+        <div class="hero-grid">
+          <div>
+            <div class="hero-badge" data-i18n="heroBadge">日系卡通喫茶 × 軟萌貓咖 (=①ω①=)</div>
+            <h1 class="hero-title-main">ふわふわ肉球喫茶</h1>
+            <h2 class="hero-title-sub" data-i18n="heroTitle">被透明果凍甜點與呼嚕聲包圍的夢幻下午茶</h2>
+            <p class="hero-desc" data-i18n="heroDesc">
+              歡迎光臨粉嫩泡泡世界！在充滿日系懷舊卡通氣息的喫茶店裡，一邊品嚐透亮Ｑ彈的果凍聖代與蘇打，一邊被 6 位可愛的貓店長療癒吧 (つ´ω`)つ♡
+            </p>
+            <div class="hero-actions">
+              <button type="button" onclick="navigateTo('cats')" class="jelly-btn" data-i18n="heroCtaCats">認識貓店長 (=^･ω･^=)</button>
+              <button type="button" onclick="navigateTo('reserve')" class="jelly-btn-soft" style="color: var(--pink-500);" data-i18n="heroCtaReserve">線上預約座位 ✿</button>
+            </div>
+          </div>
+
+          <div class="hero-logo-wrap">
+            <div class="hero-logo-circle">
+              <svg viewBox="0 0 280 230" style="width: 100%; height: 100%;"><use href="#fuwafuwaCatLogo"/></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Visitor Counter & Music Box Radio -->
+      <div class="grid-2">
+        <div class="jelly-card widget-card">
+          <div class="widget-head">
+            <h3>🎀 <span data-i18n="counterTitle">喫茶店訪客計數器</span></h3>
+            <span class="widget-chip">LIVE (=^･ω･^=)</span>
+          </div>
+          <div class="counter-digits" id="visitorDigits"></div>
+          <p style="text-align:center; font-size:0.84rem; font-weight:700; color:var(--cocoa-soft);" data-i18n="counterNote">
+            感謝你是今天第 N 位推開喫茶店玻璃門的幸運旅人 (๑´ㅂ`๑)♡
+          </p>
+        </div>
+
+        <div class="jelly-card widget-card">
+          <div class="widget-head">
+            <h3>🎵 <span data-i18n="playerTitle">喫茶店音樂盒電台</span></h3>
+            <span id="musicStatusBadge" class="widget-chip">PAUSED ♪</span>
+          </div>
+          <div class="player-row">
+            <button type="button" onclick="toggleMusic()" id="mainPlayBtn" class="jelly-btn play-circle-btn">▶</button>
+            <div class="player-meta">
+              <div id="trackNameDisplay" class="track-title">草莓果凍八音盒 (Strawberry Jelly Box)</div>
+              <div class="track-sub" data-i18n="playerSub">Web Audio 即時合成・點擊即可播放 ♫</div>
+            </div>
+            <select onchange="changeTrack(this.value)" class="jelly-input" style="width:auto; padding:6px 10px; font-size:0.78rem;">
+              <option value="0">Track 1</option>
+              <option value="1">Track 2</option>
+              <option value="2">Track 3</option>
+            </select>
+          </div>
+          <div class="vol-row">
+            <span>VOL</span>
+            <input type="range" min="0" max="1" step="0.05" value="0.4" oninput="setVolume(this.value)" />
+            <span id="volLabel" style="color:var(--pink-500);">40%</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Highlights Grid -->
+      <div class="grid-4">
+        <button type="button" onclick="navigateTo('cats')" class="jelly-card jelly-hover highlight-card">
+          <div class="emoji">🐾</div>
+          <h3 data-i18n="hlCatsTitle">6 位可愛貓店長</h3>
+          <p data-i18n="hlCatsDesc">點擊摸摸牠們，收集滿滿的呼嚕愛心吧 (ﾉ&gt;ω&lt;)ﾉ</p>
+        </button>
+        <button type="button" onclick="navigateTo('menu')" class="jelly-card jelly-hover highlight-card">
+          <div class="emoji">🍮</div>
+          <h3 data-i18n="hlMenuTitle">透明果凍喫茶菜單</h3>
+          <p data-i18n="hlMenuDesc">Ｑ彈草莓果凍、奶油蘇打與貓咪小點心 (๑´ㅂ`๑)</p>
+        </button>
+        <button type="button" onclick="navigateTo('media')" class="jelly-card jelly-hover highlight-card">
+          <div class="emoji">📺</div>
+          <h3 data-i18n="hlMediaTitle">復古映像與環境音</h3>
+          <p data-i18n="hlMediaDesc">YouTube 療癒映像與雨聲・呼嚕混音器 ♪</p>
+        </button>
+        <button type="button" onclick="navigateTo('reserve')" class="jelly-card jelly-hover highlight-card">
+          <div class="emoji">💌</div>
+          <h3 data-i18n="hlResTitle">線上預約與留言板</h3>
+          <p data-i18n="hlResDesc">預約靠窗貓咪席位，寫下你的顏文字祝福 (｡･ω･｡)ﾉ♡</p>
+        </button>
+      </div>
+    </section>
+
+    <!-- PAGE 2: CAT MANAGERS (貓咪店長) -->
+    <section id="page-cats" class="page-section section-stack">
+      <div class="section-heading">
+        <h2 data-i18n="catsHeading">貓咪店長名鑑 (=^･ω･^=)</h2>
+        <p data-i18n="catsSub">每一位貓店長都有專屬個性與最愛零食，按下「摸摸貓咪」看看牠們的反應吧 ♡</p>
+      </div>
+      <div class="filter-bar">
+        <button type="button" onclick="filterCats('all', this)" class="cat-filter-btn jelly-btn-soft pill-active" data-i18n="filterAll">全部 (6)</button>
+        <button type="button" onclick="filterCats('clingy', this)" class="cat-filter-btn jelly-btn-soft" data-i18n="filterClingy">親人派 (｡･ω･｡)</button>
+        <button type="button" onclick="filterCats('foodie', this)" class="cat-filter-btn jelly-btn-soft" data-i18n="filterFoodie">貪吃派 (๑´ㅂ`๑)</button>
+        <button type="button" onclick="filterCats('sleepy', this)" class="cat-filter-btn jelly-btn-soft" data-i18n="filterSleepy">愛睡派 (=①ω①=)</button>
+      </div>
+      <div id="catsGrid" class="grid-3"></div>
+    </section>
+
+    <!-- PAGE 3: MENU (喫茶菜單) -->
+    <section id="page-menu" class="page-section section-stack">
+      <div class="section-heading">
+        <h2 data-i18n="menuHeading">透明果凍喫茶菜單 (๑´ㅂ`๑)</h2>
+        <p data-i18n="menuSub">每一道餐點都像寶石果凍般閃閃發亮！點擊「加入托盤」可試算金額喔 ✿</p>
+      </div>
+      <div class="filter-bar">
+        <button type="button" onclick="switchMenuTab('drinks', this)" class="menu-tab-btn jelly-btn-soft pill-active" data-i18n="tabDrinks">🍹 招牌飲品</button>
+        <button type="button" onclick="switchMenuTab('jelly', this)" class="menu-tab-btn jelly-btn-soft" data-i18n="tabJelly">🍮 果凍甜點</button>
+        <button type="button" onclick="switchMenuTab('light', this)" class="menu-tab-btn jelly-btn-soft" data-i18n="tabLight">🥪 輕食餐點</button>
+        <button type="button" onclick="switchMenuTab('treats', this)" class="menu-tab-btn jelly-btn-soft" data-i18n="tabTreats">🐟 貓咪零食</button>
+      </div>
+      <div id="menuGrid" class="grid-3"></div>
+    </section>
+
+    <!-- PAGE 4: VIBES & MEDIA (映像氛圍) -->
+    <section id="page-media" class="page-section section-stack">
+      <div class="section-heading">
+        <h2 data-i18n="mediaHeading">映像與氛圍空間 📺</h2>
+        <p data-i18n="mediaSub">打開復古粉色電視機，搭配雨聲與貓咪呼嚕混音器，在家也能享受喫茶店氛圍 ♪</p>
+      </div>
+
+      <div class="retro-tv">
+        <div class="tv-bar">
+          <span>● ● FUWAFUWA TV・CH 01</span>
+          <span class="soft-tag">Lo-Fi Cafe Live</span>
+        </div>
+        <div class="tv-screen">
+          <iframe
+            src="https://www.youtube.com/embed/jfKfPfyJRdk?rel=0"
+            title="Lo-Fi Cafe Atmosphere"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+
+      <div class="jelly-card mixer-card section-stack">
+        <h3 style="font-size:1.15rem; font-weight:900; color:var(--pink-500);">🎧 <span data-i18n="mixerTitle">虛擬喫茶店・環境音混音器</span></h3>
+        <div class="grid-3">
+          <button type="button" onclick="toggleMusic()" class="jelly-btn-soft mixer-btn">
+            <span class="emoji">🎼</span>
+            <span>八音盒旋律</span>
+            <span class="state" id="mixerMusicState">OFF</span>
+          </button>
+          <button type="button" onclick="toggleRain()" class="jelly-btn-soft mixer-btn">
+            <span class="emoji">🌧️</span>
+            <span>窗邊輕柔雨聲</span>
+            <span class="state" id="mixerRainState">OFF</span>
+          </button>
+          <button type="button" onclick="togglePurr()" class="jelly-btn-soft mixer-btn">
+            <span class="emoji">🐱</span>
+            <span>貓咪暖暖呼嚕</span>
+            <span class="state" id="mixerPurrState">OFF</span>
+          </button>
+        </div>
+      </div>
+
+      <div>
+        <h3 style="text-align:center; font-size:1.15rem; font-weight:900; color:var(--pink-500); margin-bottom:16px;" data-i18n="galleryTitle">店內果凍角落寫真 (點擊放大) ✿</h3>
+        <div class="grid-3">
+          <button type="button" onclick="openLightbox('☁️ 雲朵靠窗貓咪席', '午後陽光穿透透明粉色窗簾，是布丁店長最愛打盹的黃金寶座 (=①ω①=)')" class="jelly-card jelly-hover gallery-card">
+            <div class="gallery-thumb">🪟</div>
+            <strong>雲朵靠窗貓咪席</strong>
+          </button>
+          <button type="button" onclick="openLightbox('🍮 透明果凍展示吧台', '每天早上現做的草莓、水蜜桃、蜜瓜蘇打果凍，在燈光下閃閃發光 (๑´ㅂ`๑)')" class="jelly-card jelly-hover gallery-card">
+            <div class="gallery-thumb">🍮</div>
+            <strong>透明果凍展示吧台</strong>
+          </button>
+          <button type="button" onclick="openLightbox('🎀 復古漫畫與貼紙牆', '提供日系懷舊少女漫畫免費翻閱，還可以拍一張粉嫩拍立得留念 (ﾉ>ω<)ﾉ')" class="jelly-card jelly-hover gallery-card">
+            <div class="gallery-thumb">📚</div>
+            <strong>復古漫畫與貼紙牆</strong>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 5: STORE INFO (店鋪資訊) -->
+    <section id="page-access" class="page-section section-stack">
+      <div class="section-heading">
+        <h2 data-i18n="accessHeading">店鋪資訊與交通地圖 📍</h2>
+        <p data-i18n="accessSub">來找貓店長們玩耍前，請先看看小守則與地圖喔 (｡･ω･｡)ﾉ♡</p>
+      </div>
+
+      <div class="access-grid">
+        <div class="section-stack" style="text-align:left;">
+          <div class="jelly-card info-card">
+            <h3>🏪 基本資訊</h3>
+            <ul class="info-list">
+              <li><span>⏰</span><span><strong>營業時間：</strong>11:00 - 20:30（週二公休）</span></li>
+              <li><span>☎️</span><span><strong>聯絡電話：</strong>06-555-0199（示範電話）</span></li>
+              <li>
+                <span>🏠</span>
+                <div>
+                  <strong>店鋪地址：</strong><span id="shopAddressText">台南市永康區中華路 123 號 2 樓（示範地址）</span>
+                  <div style="margin-top:8px;">
+                    <button type="button" onclick="copyAddress()" class="jelly-btn-soft" style="padding:6px 14px; font-size:0.78rem; color:var(--pink-500);">📋 複製地址</button>
+                  </div>
+                </div>
+              </li>
+              <li><span>💰</span><span><strong>低消方式：</strong>每人一杯飲品或一份果凍甜點（限時 90 分鐘）</span></li>
+            </ul>
+          </div>
+
+          <div class="jelly-card info-card">
+            <h3>🐾 貓咖互動小守則</h3>
+            <ul class="info-list">
+              <li><span>✅</span><span>拍照請記得關閉閃光燈 (=①ω①=)</span></li>
+              <li><span>✅</span><span>入店請先用店內泡泡洗手與酒精消毒</span></li>
+              <li><span>✅</span><span>請溫柔輕撫貓咪，不要強行抱起喔</span></li>
+              <li><span>✅</span><span>請勿餵食貓咪人類的甜點或飲料</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="jelly-card" style="padding:18px;">
+          <div class="map-frame">
+            <iframe
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%B0%B8%E5%BA%B7%E5%8D%80&output=embed">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 6: BOOKING & GUESTBOOK (預約與留言) -->
+    <section id="page-reserve" class="page-section section-stack">
+      <div class="section-heading">
+        <h2 data-i18n="reserveHeading">線上預約與可愛留言板 💌</h2>
+        <p data-i18n="reserveSub">提前預約好位置，也歡迎在留言板留下你最喜歡的顏文字喔 (つ´ω`)つ</p>
+      </div>
+
+      <div class="grid-2" style="align-items:start;">
+        <!-- Reservation Form -->
+        <div class="jelly-card form-card">
+          <h3>📅 線上座位預約</h3>
+          <form id="reserveForm" onsubmit="handleReserve(event)" class="form-stack">
+            <div>
+              <label class="form-label">姓名 / 暱稱 *</label>
+              <input required type="text" id="resName" placeholder="例如：小桃" class="jelly-input" />
+            </div>
+            <div class="grid-2" style="gap:12px;">
+              <div>
+                <label class="form-label">日期 *</label>
+                <input required type="date" id="resDate" class="jelly-input" />
+              </div>
+              <div>
+                <label class="form-label">時段 *</label>
+                <select id="resTime" class="jelly-input">
+                  <option>11:30 - 13:00</option>
+                  <option>13:30 - 15:00</option>
+                  <option>15:30 - 17:00</option>
+                  <option>17:30 - 19:00</option>
+                </select>
+              </div>
+            </div>
+            <div class="grid-2" style="gap:12px;">
+              <div>
+                <label class="form-label">人數</label>
+                <select id="resParty" class="jelly-input">
+                  <option value="1">1 位</option>
+                  <option value="2" selected>2 位</option>
+                  <option value="3">3 位</option>
+                  <option value="4">4 位</option>
+                </select>
+              </div>
+              <div>
+                <label class="form-label">偏好座位</label>
+                <select id="resSeat" class="jelly-input">
+                  <option>靠窗貓咪席</option>
+                  <option>果凍吧台席</option>
+                  <option>柔軟沙發區</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label class="form-label">備註（例如想找哪位貓店長）</label>
+              <textarea id="resNote" rows="2" placeholder="想跟麻糬店長打招呼 (=^･ω･^=)" class="jelly-input"></textarea>
+            </div>
+            <button type="submit" class="jelly-btn" style="width:100%;">送出預約 (｡･ω･｡)ﾉ♡</button>
+          </form>
+        </div>
+
+        <!-- Guestbook -->
+        <div class="jelly-card form-card">
+          <h3>📝 訪客留言板</h3>
+          <form onsubmit="addGuestbookMsg(event)" class="form-stack">
+            <input required type="text" id="gbName" placeholder="你的暱稱" class="jelly-input" />
+            <textarea required id="gbMsg" rows="2" placeholder="留下你的心情吧..." class="jelly-input"></textarea>
+            <div class="kaomoji-bar">
+              <button type="button" onclick="appendKaomoji('(=^･ω･^=)')" class="jelly-btn-soft kaomoji-chip">(=^･ω･^=)</button>
+              <button type="button" onclick="appendKaomoji('(｡･ω･｡)ﾉ♡')" class="jelly-btn-soft kaomoji-chip">(｡･ω･｡)ﾉ♡</button>
+              <button type="button" onclick="appendKaomoji('(๑´ㅂ`๑)')" class="jelly-btn-soft kaomoji-chip">(๑´ㅂ`๑)</button>
+              <button type="button" onclick="appendKaomoji('(ﾉ>ω<)ﾉ')" class="jelly-btn-soft kaomoji-chip">(ﾉ&gt;ω&lt;)ﾉ</button>
+              <button type="button" onclick="appendKaomoji('(=①ω①=)')" class="jelly-btn-soft kaomoji-chip">(=①ω①=)</button>
+            </div>
+            <button type="submit" class="jelly-btn-soft" style="width:100%; color:var(--pink-500);">貼上留言紙條 ✿</button>
+          </form>
+          <div id="guestbookList" class="gb-list"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Floating Mini Music Bar -->
+  <div class="jelly-card mini-player">
+    <button type="button" onclick="toggleMusic()" id="miniPlayBtn" class="jelly-btn play-circle-btn">▶</button>
+    <div class="mini-text">
+      <strong>BGM RADIO</strong>
+      <span id="miniTrackStatus">Click to play ♪</span>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="jelly-card toast">
+    <span id="toastText">複製成功 (=^･ω･^=)</span>
+  </div>
+
+  <!-- Order Tray Modal -->
+  <div id="trayModal" class="modal-backdrop" onclick="if(event.target===this) closeTrayModal()">
+    <div class="jelly-card modal-box">
+      <div class="modal-head">
+        <h3>🍮 我的點餐托盤</h3>
+        <button type="button" onclick="closeTrayModal()" class="jelly-btn-soft" style="width:34px; height:34px; padding:0;">✕</button>
+      </div>
+      <div id="trayItemsList" class="tray-list"></div>
+      <div class="tray-total-row">
+        <span>預估總計</span>
+        <span id="trayTotal" style="color:var(--pink-500); font-size:1.25rem;">NT$ 0</span>
+      </div>
+      <div class="grid-2" style="gap:10px;">
+        <button type="button" onclick="clearTray()" class="jelly-btn-soft">清空托盤</button>
+        <button type="button" onclick="closeTrayModal(); navigateTo('reserve')" class="jelly-btn">去預約座位 ♡</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reservation Confirmation Modal -->
+  <div id="reserveModal" class="modal-backdrop" onclick="if(event.target===this) closeModal('reserveModal')">
+    <div class="jelly-card modal-box" style="text-align:center;">
+      <div style="font-size:3rem;">🎀</div>
+      <h3 style="color:var(--pink-500); font-weight:900;">預約申請已收到！</h3>
+      <p id="reserveModalBody" style="font-size:0.9rem; font-weight:700; color:var(--cocoa-soft);"></p>
+      <button type="button" onclick="closeModal('reserveModal')" class="jelly-btn">太好了 (=^･ω･^=)</button>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div id="lightboxModal" class="modal-backdrop" onclick="if(event.target===this) closeModal('lightboxModal')">
+    <div class="jelly-card modal-box" style="text-align:center;">
+      <h3 id="lbTitle" style="color:var(--pink-500); font-weight:900;"></h3>
+      <p id="lbDesc" style="font-size:0.92rem; font-weight:700; color:var(--cocoa-soft);"></p>
+      <button type="button" onclick="closeModal('lightboxModal')" class="jelly-btn-soft">關閉視窗</button>
+    </div>
+  </div>
+
+  <!-- Footer (Single Official Logo) -->
+  <footer class="site-footer">
+    <div class="jelly-card footer-inner">
+      <div class="footer-logo">
+        <svg viewBox="0 0 280 230" width="32" height="32"><use href="#fuwafuwaCatLogo"/></svg>
+      </div>
+      <p>© 2026 ふわふわ肉球喫茶 (FuwaFuwa Paw Kissaten) ・ Made with soft jelly &amp; purrs (=^･ω･^=)♡</p>
+    </div>
+  </footer>
+
+  <script>
+    // ---------- Pixel Cat Cursor Toggle ----------
+    let pixelCursorEnabled = true;
+    function togglePixelCursor() {
+      pixelCursorEnabled = !pixelCursorEnabled;
+      document.body.classList.toggle('pixel-cat-cursor', pixelCursorEnabled);
+      document.querySelectorAll('.pixel-cursor-label').forEach(el => {
+        el.textContent = pixelCursorEnabled ? '像素貓 ON' : '像素貓 OFF';
+      });
+      showToast(pixelCursorEnabled ? '像素貓咪游標已開啟 🐾' : '已切換回一般游標');
+    }
+
+    document.addEventListener('click', (e) => {
+      if (!pixelCursorEnabled) return;
+      if (window.matchMedia('(hover: none), (pointer: coarse)').matches) return;
+      const spark = document.createElement('span');
+      spark.className = 'pixel-spark';
+      const icons = ['🐾', '💗', '✦', '♡'];
+      spark.textContent = icons[Math.floor(Math.random() * icons.length)];
+      spark.style.left = e.clientX + 'px';
+      spark.style.top = e.clientY + 'px';
+      document.body.appendChild(spark);
+      setTimeout(() => spark.remove(), 650);
+    });
+
+    // ---------- Floating Background Bubbles ----------
+    (function createBubbles() {
+      const container = document.getElementById('bgBubbles');
+      for (let i = 0; i < 14; i++) {
+        const b = document.createElement('div');
+        b.className = 'bubble';
+        const size = 24 + Math.random() * 64;
+        b.style.width = size + 'px';
+        b.style.height = size + 'px';
+        b.style.left = Math.random() * 100 + '%';
+        b.style.animationDuration = (15 + Math.random() * 15) + 's';
+        b.style.animationDelay = (-Math.random() * 20) + 's';
+        container.appendChild(b);
+      }
+    })();
+
+    // ---------- Strict SPA Navigation ----------
+    function navigateTo(pageId) {
+      document.querySelectorAll('.page-section').forEach(s => s.classList.remove('active'));
+      const target = document.getElementById('page-' + pageId);
+      if (target) target.classList.add('active');
+
+      document.querySelectorAll('[data-nav]').forEach(btn => {
+        btn.classList.toggle('pill-active', btn.dataset.nav === pageId);
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobileDrawer').classList.toggle('open');
+    }
+    function closeMobileMenu() {
+      document.getElementById('mobileDrawer').classList.remove('open');
+    }
+
+    // ---------- Modals & Toast ----------
+    function closeModal(id) {
+      document.getElementById(id).classList.remove('open');
+    }
+    function openTrayModal() {
+      document.getElementById('trayModal').classList.add('open');
+    }
+    function closeTrayModal() {
+      document.getElementById('trayModal').classList.remove('open');
+    }
+    let toastTimer = null;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastText').textContent = msg;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 2400);
+    }
+
+    // ---------- Visitor Counter ----------
+    (function initCounter() {
+      let count = parseInt(localStorage.getItem('fuwa_visitor_count') || '1284', 10);
+      count += 1;
+      localStorage.setItem('fuwa_visitor_count', String(count));
+      const str = String(count).padStart(6, '0');
+      document.getElementById('visitorDigits').innerHTML = str.split('').map(d => `<span class="counter-digit">${d}</span>`).join('');
+    })();
+
+    // ---------- Multi-Language (ZH / EN / JA) ----------
+    const i18n = {
+      zh: {
+        brandSub: '蓬蓬肉球喫茶店 (=^･ω･^=)',
+        navHome: '首頁', navCats: '貓咪店長', navMenu: '喫茶菜單', navMedia: '映像氛圍', navAccess: '店鋪資訊', navReserve: '預約留言',
+        heroBadge: '日系卡通喫茶 × 軟萌貓咖 (=①ω①=)',
+        heroTitle: '被透明果凍甜點與呼嚕聲包圍的夢幻下午茶',
+        heroDesc: '歡迎光臨粉嫩泡泡世界！在充滿日系懷舊卡通氣息的喫茶店裡，一邊品嚐透亮Ｑ彈的果凍聖代與蘇打，一邊被 6 位可愛的貓店長療癒吧 (つ´ω`)つ♡',
+        heroCtaCats: '認識貓店長 (=^･ω･^=)', heroCtaReserve: '線上預約座位 ✿',
+        counterTitle: '喫茶店訪客計數器', playerTitle: '喫茶店音樂盒電台', playerSub: 'Web Audio 即時合成・點擊即可播放 ♫',
+        hlCatsTitle: '6 位可愛貓店長', hlCatsDesc: '點擊摸摸牠們，收集滿滿的呼嚕愛心吧 (ﾉ>ω<)ﾉ',
+        hlMenuTitle: '透明果凍喫茶菜單', hlMenuDesc: 'Ｑ彈草莓果凍、奶油蘇打與貓咪小點心 (๑´ㅂ`๑)',
+        hlMediaTitle: '復古映像與環境音', hlMediaDesc: 'YouTube 療癒映像與雨聲・呼嚕混音器 ♪',
+        hlResTitle: '線上預約與留言板', hlResDesc: '預約靠窗貓咪席位，寫下你的顏文字祝福 (｡･ω･｡)ﾉ♡',
+        catsHeading: '貓咪店長名鑑 (=^･ω･^=)', catsSub: '每一位貓店長都有專屬個性與最愛零食，按下「摸摸貓咪」看看牠們的反應吧 ♡',
+        filterAll: '全部 (6)', filterClingy: '親人派 (｡･ω･｡)', filterFoodie: '貪吃派 (๑´ㅂ`๑)', filterSleepy: '愛睡派 (=①ω①=)',
+        menuHeading: '透明果凍喫茶菜單 (๑´ㅂ`๑)', menuSub: '每一道餐點都像寶石果凍般閃閃發亮！點擊「加入托盤」可試算金額喔 ✿',
+        tabDrinks: '🍹 招牌飲品', tabJelly: '🍮 果凍甜點', tabLight: '🥪 輕食餐點', tabTreats: '🐟 貓咪零食',
+        mediaHeading: '映像與氛圍空間 📺', mediaSub: '打開復古粉色電視機，搭配雨聲與貓咪呼嚕混音器，在家也能享受喫茶店氛圍 ♪',
+        mixerTitle: '虛擬喫茶店・環境音混音器', galleryTitle: '店內果凍角落寫真 (點擊放大) ✿',
+        accessHeading: '店鋪資訊與交通地圖 📍', accessSub: '來找貓店長們玩耍前，請先看看小守則與地圖喔 (｡･ω･｡)ﾉ♡',
+        reserveHeading: '線上預約與可愛留言板 💌', reserveSub: '提前預約好位置，也歡迎在留言板留下你最喜歡的顏文字喔 (つ´ω`)つ',
+      },
+      en: {
+        brandSub: 'FuwaFuwa Paw Kissaten (=^･ω･^=)',
+        navHome: 'Home', navCats: 'Our Cats', navMenu: 'Menu', navMedia: 'Media', navAccess: 'Access', navReserve: 'Reserve',
+        heroBadge: 'Japanese Cartoon Kissaten × Cat Cafe (=①ω①=)',
+        heroTitle: 'A dreamy afternoon tea of translucent jelly & gentle purrs',
+        heroDesc: 'Welcome to our pastel bubble world! Enjoy glossy jelly parfaits and cream sodas while being comforted by our 6 adorable cat staff (つ´ω`)つ♡',
+        heroCtaCats: 'Meet Our Cats (=^･ω･^=)', heroCtaReserve: 'Book a Seat ✿',
+        counterTitle: 'Cafe Visitor Counter', playerTitle: 'Music Box Radio', playerSub: 'Synthesized live via Web Audio ♫',
+        hlCatsTitle: '6 Cute Cat Staff', hlCatsDesc: 'Tap to pet them and burst heart particles (ﾉ>ω<)ﾉ',
+        hlMenuTitle: 'Jelly Kissaten Menu', hlMenuDesc: 'Strawberry jelly, cream soda & cat treats (๑´ㅂ`๑)',
+        hlMediaTitle: 'Media & Ambience', hlMediaDesc: 'YouTube live room + rain & purr mixer ♪',
+        hlResTitle: 'Reserve & Guestbook', hlResDesc: 'Book a sunny window seat & leave a note (｡･ω･｡)ﾉ♡',
+        catsHeading: 'Our Cat Staff (=^･ω･^=)', catsSub: 'Each cat has a unique personality and favorite treat. Give them a gentle pet! ♡',
+        filterAll: 'All (6)', filterClingy: 'Clingy (｡･ω･｡)', filterFoodie: 'Foodie (๑´ㅂ`๑)', filterSleepy: 'Sleepy (=①ω①=)',
+        menuHeading: 'Translucent Jelly Menu (๑´ㅂ`๑)', menuSub: 'Sparkling like pastel gems! Add items to your tray to calculate the total ✿',
+        tabDrinks: '🍹 Drinks', tabJelly: '🍮 Jelly Sweets', tabLight: '🥪 Light Meals', tabTreats: '🐟 Cat Treats',
+        mediaHeading: 'Media & Atmosphere 📺', mediaSub: 'Turn on the retro pink TV and mix cozy rain and purr sounds ♪',
+        mixerTitle: 'Virtual Cafe Ambient Mixer', galleryTitle: 'Cafe Corners Gallery (Click to zoom) ✿',
+        accessHeading: 'Access & Cafe Rules 📍', accessSub: 'Please check our hours, location, and gentle cat rules (｡･ω･｡)ﾉ♡',
+        reserveHeading: 'Reservation & Guestbook 💌', reserveSub: 'Reserve your cozy seat and leave a cute kaomoji note (つ´ω`)つ',
+      },
+      ja: {
+        brandSub: 'ふわふわ肉球喫茶 (=^･ω･^=)',
+        navHome: 'ホーム', navCats: '猫店長', navMenu: 'メニュー', navMedia: '映像・音', navAccess: 'アクセス', navReserve: '予約・伝言',
+        heroBadge: 'レトロ可愛い喫茶 × 猫カフェ (=①ω①=)',
+        heroTitle: '透明ゼリーとゴロゴロ音に包まれる夢のティータイム',
+        heroDesc: 'パステルピンクの泡の世界へようこそ！キラキラのクリームソーダやゼリーを楽しみながら、6匹の猫店長に癒やされてね (つ´ω`)つ♡',
+        heroCtaCats: '猫店長に会う (=^･ω･^=)', heroCtaReserve: 'お席を予約 ✿',
+        counterTitle: 'ご来店カウンター', playerTitle: 'オルゴールラジオ', playerSub: 'Web Audioでリアルタイム演奏中 ♫',
+        hlCatsTitle: '6匹の猫店長たち', hlCatsDesc: 'なでなでしてハートをいっぱい集めよう (ﾉ>ω<)ﾉ',
+        hlMenuTitle: '透明ゼリーメニュー', hlMenuDesc: 'いちごゼリーやクリームソーダがいっぱい (๑´ㅂ`๑)',
+        hlMediaTitle: '映像と環境音', hlMediaDesc: 'YouTubeと雨音・ゴロゴロ音ミキサー ♪',
+        hlResTitle: '予約・ゲストブック', hlResDesc: '窓側の席を予約して顔文字を残してね (｡･ω･｡)ﾉ♡',
+        catsHeading: '猫店長プロフィール (=^･ω･^=)', catsSub: 'それぞれ性格や大好きなおやつが違うよ。「なでなで」を押してね ♡',
+        filterAll: 'すべて (6)', filterClingy: '甘えん坊 (｡･ω･｡)', filterFoodie: '食いしん坊 (๑´ㅂ`๑)', filterSleepy: 'ねむねむ (=①ω①=)',
+        menuHeading: 'キラキラ喫茶メニュー (๑´ㅂ`๑)', menuSub: '宝石みたいなゼリーがいっぱい！「トレイに入れる」で合計がわかるよ ✿',
+        tabDrinks: '🍹 ドリンク', tabJelly: '🍮 ゼリー', tabLight: '🥪 軽食', tabTreats: '🐟 猫おやつ',
+        mediaHeading: '映像と空間 📺', mediaSub: 'ピンクのレトロテレビと雨音・ゴロゴロ音でくつろいでね ♪',
+        mixerTitle: 'バーチャル喫茶・環境音ミキサー', galleryTitle: '店内の可愛いコーナー (クリック拡大) ✿',
+        accessHeading: '店舗情報・地図 📍', accessSub: 'ご来店の前に営業時間とルールをチェックしてね (｡･ω･｡)ﾉ♡',
+        reserveHeading: 'オンライン予約・伝言板 💌', reserveSub: 'お席の予約と、可愛い顔文字メッセージを残してね (つ´ω`)つ',
+      }
+    };
+
+    function setLang(lang) {
+      const dict = i18n[lang];
+      if (!dict) return;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+      document.querySelectorAll('[data-lang-btn]').forEach(btn => {
+        btn.classList.toggle('pill-active', btn.dataset.langBtn === lang);
+      });
+      showToast(lang === 'zh' ? '已切換為繁體中文 (=^･ω･^=)' : lang === 'en' ? 'Switched to English (=^･ω･^=)' : '日本語に切り替えました (=^･ω･^=)');
+    }
+
+    // ---------- Cat Managers ----------
+    const catsData = [
+      { id: 1, name: '麻糬 (Mochi)', breed: '白色蘇格蘭摺耳', type: 'clingy', color: '#fff', ear: '#ffd1e3', treat: '草莓優格肉泥', mood: '超想討摸 (｡･ω･｡)ﾉ♡', react: '呼嚕嚕～最喜歡你摸下巴了 (=^･ω･^=)♡' },
+      { id: 2, name: '布丁 (Purin)', breed: '奶油橘曼赤肯', type: 'foodie', color: '#ffe8cc', ear: '#ffc08a', treat: '鮭魚小脆餅', mood: '尋找點心中 (๑´ㅂ`๑)', react: '喵嗚！你手上有藏零食嗎？ (๑´ㅂ`๑)✧' },
+      { id: 3, name: '大福 (Daifuku)', breed: '粉灰英國短毛', type: 'sleepy', color: '#ebe4f0', ear: '#d8c2e8', treat: '鮮乳起司條', mood: '半夢半醒 (=①ω①=)', react: '唔嗯…再讓我睡五分鐘…(=①ω①=)zzZ' },
+      { id: 4, name: '可可 (Cocoa)', breed: '三花米克斯', type: 'clingy', color: '#fff5ee', ear: '#ffb6a3', treat: '雞肉凍乾', mood: '搖尾巴歡迎 (ﾉ>ω<)ﾉ', react: '蹭蹭！今天也要一起喝蘇打嗎？(つ´ω`)つ' },
+      { id: 5, name: '蘇打 (Soda)', breed: '藍雙布偶貓', type: 'sleepy', color: '#edf6ff', ear: '#b8dcf7', treat: '干貝泥', mood: '窗邊發呆中 ♪', react: '呼嚕…陽光暖暖的好舒服 (*´꒳`*)' },
+      { id: 6, name: '糰子 (Dango)', breed: '粉棕美短', type: 'foodie', color: '#f7e4df', ear: '#f2b8b5', treat: '柴魚片', mood: '電力 100% ✿', react: '好吃好吃！再摸一下就給你握手 ✿' },
+    ];
+
+    function catAvatarSvg(bg, ear) {
+      return `
+        <svg viewBox="0 0 120 120" width="96" height="96">
+          <path d="M22 52 L28 20 L52 38 Z" fill="${bg}" stroke="#ff9ec2" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M28 46 L31 28 L44 38 Z" fill="${ear}"/>
+          <path d="M98 52 L92 20 L68 38 Z" fill="${bg}" stroke="#ff9ec2" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M92 46 L89 28 L76 38 Z" fill="${ear}"/>
+          <ellipse cx="60" cy="68" rx="38" ry="33" fill="${bg}" stroke="#ff9ec2" stroke-width="3"/>
+          <ellipse cx="40" cy="73" rx="6" ry="3.5" fill="#ffb6d2" opacity="0.85"/>
+          <ellipse cx="80" cy="73" rx="6" ry="3.5" fill="#ffb6d2" opacity="0.85"/>
+          <circle cx="46" cy="64" r="4" fill="#6e4555"/>
+          <circle cx="74" cy="64" r="4" fill="#6e4555"/>
+          <circle cx="44.8" cy="62.5" r="1.4" fill="#fff"/>
+          <circle cx="72.8" cy="62.5" r="1.4" fill="#fff"/>
+          <path d="M55 71 Q57.5 75 60 71 Q62.5 75 65 71" fill="none" stroke="#6e4555" stroke-width="2.2" stroke-linecap="round"/>
+          <polygon points="58,67 62,67 60,70" fill="#ff85b5"/>
+        </svg>`;
+    }
+
+    function renderCats(filter = 'all') {
+      const list = filter === 'all' ? catsData : catsData.filter(c => c.type === filter);
+      document.getElementById('catsGrid').innerHTML = list.map(c => `
+        <div class="jelly-card jelly-hover cat-card">
+          <div class="cat-avatar-wrap">${catAvatarSvg(c.color, c.ear)}</div>
+          <div>
+            <div class="cat-name">${c.name}</div>
+            <div class="cat-breed">${c.breed}</div>
+          </div>
+          <div class="tag-row">
+            <span class="soft-tag">${c.mood}</span>
+            <span class="soft-tag" style="background:rgba(255,255,255,0.85); color:var(--cocoa);">愛吃：${c.treat}</span>
+          </div>
+          <button type="button" onclick="petCat(event, '${c.react.replace(/'/g, "\\'")}')" class="jelly-btn" style="width:100%;">摸摸貓咪 🐾</button>
+        </div>
+      `).join('');
+    }
+    renderCats();
+
+    function filterCats(type, btn) {
+      document.querySelectorAll('.cat-filter-btn').forEach(b => b.classList.remove('pill-active'));
+      btn.classList.add('pill-active');
+      renderCats(type);
+    }
+
+    function petCat(e, message) {
+      showToast(message);
+      const emojis = ['💗', '🐾', '✨', '💖', '✿'];
+      for (let i = 0; i < 8; i++) {
+        const p = document.createElement('span');
+        p.className = 'particle';
+        p.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+        p.style.left = (e.clientX || window.innerWidth / 2) + 'px';
+        p.style.top = (e.clientY || window.innerHeight / 2) + 'px';
+        p.style.setProperty('--tx', (Math.random() - 0.5) * 140 + 'px');
+        p.style.setProperty('--ty', (-60 - Math.random() * 90) + 'px');
+        p.style.setProperty('--rot', (Math.random() - 0.5) * 60 + 'deg');
+        document.body.appendChild(p);
+        setTimeout(() => p.remove(), 1050);
+      }
+    }
+
+    // ---------- Menu & Tray Calculator ----------
+    const menuData = {
+      drinks: [
+        { id: 'd1', name: '草莓雲朵蘇打果凍', price: 160, emoji: '🍓', tag: '人氣 No.1', desc: '透亮粉色氣泡飲搭配棉花糖與愛心果凍。' },
+        { id: 'd2', name: '水蜜桃泡泡歐蕾', price: 150, emoji: '🍑', tag: '季節限定', desc: '香甜白桃果泥與綿密奶泡的夢幻漸層。' },
+        { id: 'd3', name: '肉球漂浮抹茶拿鐵', price: 170, emoji: '🍵', tag: '店長推薦', desc: '宇治抹茶上方漂浮著超可愛貓爪棉花糖。' },
+      ],
+      jelly: [
+        { id: 'j1', name: '透明櫻花果凍布丁', price: 145, emoji: '🍮', tag: '招牌必點', desc: '晃動起來超Ｑ彈，內含醃漬櫻花與草莓。' },
+        { id: 'j2', name: '星空蜜瓜果凍聖代', price: 185, emoji: '🍨', tag: '打卡推薦', desc: '雙層漸層果凍配上香草冰淇淋與星星糖。' },
+        { id: 'j3', name: '草莓牛奶果凍球', price: 130, emoji: '🫧', tag: '清爽系', desc: '一顆顆像水晶球一樣圓滾滾的牛奶果凍。' },
+      ],
+      light: [
+        { id: 'l1', name: '貓咪造型奶油吐司', price: 140, emoji: '🍞', tag: '熱騰騰', desc: '烤得金黃酥脆的貓頭厚片，附草莓果醬。' },
+        { id: 'l2', name: '滑蛋培根可頌三明治', price: 165, emoji: '🥐', tag: '早午餐', desc: '蓬鬆可頌夾入嫩滑歐姆蛋與粉嫩火腿。' },
+        { id: 'l3', name: '粉色愛心咖哩蛋包飯', price: 220, emoji: '🍛', tag: '飽足感', desc: '使用天然甜菜根調色的卡通風可愛蛋包飯。' },
+      ],
+      treats: [
+        { id: 't1', name: '貓咪專屬干貝泥', price: 60, emoji: '🐟', tag: '人氣秒殺', desc: '可以親自餵給店內貪吃派貓店長的小點心！' },
+        { id: 't2', name: '鮮蒸嫩雞胸肉丁', price: 70, emoji: '🍗', tag: '健康無鹽', desc: '每天新鮮製作，讓貓咪立刻圍過來的秘密武器。' },
+        { id: 't3', name: '手作貓草小餅乾', price: 50, emoji: '🌿', tag: '療癒互動', desc: '香噴噴的天然貓草香氣，貓咪超愛。' },
+      ]
+    };
+
+    let currentTray = [];
+
+    function renderMenu(cat = 'drinks') {
+      document.getElementById('menuGrid').innerHTML = menuData[cat].map(item => `
+        <div class="jelly-card jelly-hover menu-card">
+          <div class="menu-card-top">
+            <div class="menu-icon-box">${item.emoji}</div>
+            <span class="soft-tag">${item.tag}</span>
+          </div>
+          <h3>${item.name}</h3>
+          <p>${item.desc}</p>
+          <div class="menu-card-foot">
+            <span class="price-text">NT$ ${item.price}</span>
+            <button type="button" onclick='addToTray(${JSON.stringify(item)})' class="jelly-btn" style="padding:8px 16px; font-size:0.82rem;">加入托盤 +</button>
+          </div>
+        </div>
+      `).join('');
+    }
+    renderMenu('drinks');
+
+    function switchMenuTab(cat, btn) {
+      document.querySelectorAll('.menu-tab-btn').forEach(b => b.classList.remove('pill-active'));
+      btn.classList.add('pill-active');
+      renderMenu(cat);
+    }
+
+    function addToTray(item) {
+      const existing = currentTray.find(t => t.id === item.id);
+      if (existing) existing.qty += 1;
+      else currentTray.push({ ...item, qty: 1 });
+      updateTrayUI();
+      showToast(`已將「${item.name}」加入托盤 (๑´ㅂ\`๑)`);
+    }
+
+    function updateTrayUI() {
+      const count = currentTray.reduce((s, i) => s + i.qty, 0);
+      const total = currentTray.reduce((s, i) => s + i.price * i.qty, 0);
+      document.getElementById('navTrayCount').textContent = count;
+      document.getElementById('trayTotal').textContent = `NT$ ${total}`;
+      const list = document.getElementById('trayItemsList');
+      list.innerHTML = currentTray.length === 0
+        ? `<div style="text-align:center; padding:24px; font-weight:700; color:var(--cocoa-soft);">托盤目前空空的喔 (=①ω①=)</div>`
+        : currentTray.map(i => `
+          <div class="tray-item">
+            <span>${i.emoji} ${i.name} × ${i.qty}</span>
+            <span style="color:var(--pink-500);">NT$ ${i.price * i.qty}</span>
+          </div>`).join('');
+    }
+    updateTrayUI();
+
+    function clearTray() {
+      currentTray = [];
+      updateTrayUI();
+    }
+
+    // ---------- Copy Address & Lightbox ----------
+    function copyAddress() {
+      const text = document.getElementById('shopAddressText').textContent;
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      ta.remove();
+      showToast('地址複製成功 (=^･ω･^=)');
+    }
+
+    function openLightbox(title, desc) {
+      document.getElementById('lbTitle').textContent = title;
+      document.getElementById('lbDesc').textContent = desc;
+      document.getElementById('lightboxModal').classList.add('open');
+    }
+
+    // ---------- Reservation & Guestbook ----------
+    function handleReserve(e) {
+      e.preventDefault();
+      const name = document.getElementById('resName').value;
+      const date = document.getElementById('resDate').value;
+      const time = document.getElementById('resTime').value;
+      const party = document.getElementById('resParty').value;
+      const seat = document.getElementById('resSeat').value;
+      document.getElementById('reserveModalBody').innerHTML =
+        `親愛的 <strong>${name}</strong> 你好！<br>我們已收到你 <strong>${date} ${time}</strong><br>（${party} 位・${seat}）的預約申請 ♡<br>期待與貓店長一起迎接你 (｡･ω･｡)ﾉ♡`;
+      document.getElementById('reserveModal').classList.add('open');
+      e.target.reset();
+    }
+
+    const defaultMsgs = [
+      { name: '小桃', msg: '草莓雲朵蘇打超好喝，麻糬店長還睡在我腿上 (=^･ω･^=)♡', date: '2026/12/28' },
+      { name: 'Mina', msg: '整間店像透明粉色果凍一樣夢幻，下次還要再來 (ﾉ>ω<)ﾉ', date: '2026/12/27' },
+    ];
+    function getGuestbook() {
+      try { return JSON.parse(localStorage.getItem('fuwa_guestbook')) || defaultMsgs; }
+      catch { return defaultMsgs; }
+    }
+    function renderGuestbook() {
+      document.getElementById('guestbookList').innerHTML = getGuestbook().map(item => `
+        <div class="gb-item">
+          <div class="gb-head"><span>✿ ${item.name}</span><span>${item.date}</span></div>
+          <div class="gb-msg">${item.msg}</div>
+        </div>
+      `).join('');
+    }
+    renderGuestbook();
+
+    function appendKaomoji(k) {
+      const input = document.getElementById('gbMsg');
+      input.value += (input.value ? ' ' : '') + k;
+      input.focus();
+    }
+
+    function addGuestbookMsg(e) {
+      e.preventDefault();
+      const name = document.getElementById('gbName').value.trim();
+      const msg = document.getElementById('gbMsg').value.trim();
+      if (!name || !msg) return;
+      const list = getGuestbook();
+      const today = new Date().toISOString().slice(0, 10).replace(/-/g, '/');
+      list.unshift({ name, msg, date: today });
+      localStorage.setItem('fuwa_guestbook', JSON.stringify(list));
+      e.target.reset();
+      renderGuestbook();
+      showToast('留言貼上成功 (｡･ω･｡)ﾉ♡');
+    }
+
+    // ---------- Web Audio API: Music Box + Rain + Purr ----------
+    let audioCtx = null, masterGain = null, musicInterval = null;
+    let isPlaying = false, currentTrack = 0, noteIdx = 0;
+    let rainNode = null, purrNode = null;
+
+    const tracks = [
+      { name: '草莓果凍八音盒 (Strawberry Jelly Box)', notes: [523.25, 659.25, 783.99, 1046.5, 783.99, 659.25, 587.33, 698.46, 880, 698.46] },
+      { name: '午後貓咪呼嚕華爾滋 (Purring Waltz)', notes: [440, 523.25, 659.25, 523.25, 392, 493.88, 587.33, 493.88] },
+      { name: '奶油蘇打星空搖籃曲 (Soda Lullaby)', notes: [659.25, 783.99, 880, 987.77, 880, 783.99, 659.25, 587.33] }
+    ];
+
+    function ensureAudio() {
+      if (!audioCtx) {
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        masterGain = audioCtx.createGain();
+        masterGain.gain.value = 0.4;
+        masterGain.connect(audioCtx.destination);
+      }
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+    }
+
+    function playChime(freq) {
+      if (!audioCtx) return;
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+      gain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.18, audioCtx.currentTime + 0.04);
+      gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 1.1);
+      osc.connect(gain);
+      gain.connect(masterGain);
+      osc.start();
+      osc.stop(audioCtx.currentTime + 1.15);
+    }
+
+    function toggleMusic() {
+      ensureAudio();
+      isPlaying = !isPlaying;
+      const icon = isPlaying ? '❚❚' : '▶';
+      document.getElementById('mainPlayBtn').textContent = icon;
+      document.getElementById('miniPlayBtn').textContent = icon;
+      document.getElementById('musicStatusBadge').textContent = isPlaying ? 'PLAYING ♫' : 'PAUSED ♪';
+      document.getElementById('miniTrackStatus').textContent = isPlaying ? 'Playing ♪' : 'Paused';
+      document.getElementById('mixerMusicState').textContent = isPlaying ? 'ON ♪' : 'OFF';
+      if (isPlaying) {
+        musicInterval = setInterval(() => {
+          const seq = tracks[currentTrack].notes;
+          playChime(seq[noteIdx % seq.length]);
+          noteIdx++;
+        }, 560);
+      } else {
+        clearInterval(musicInterval);
+      }
+    }
+
+    function changeTrack(idx) {
+      currentTrack = parseInt(idx, 10);
+      noteIdx = 0;
+      document.getElementById('trackNameDisplay').textContent = tracks[currentTrack].name;
+    }
+
+    function setVolume(val) {
+      ensureAudio();
+      masterGain.gain.value = parseFloat(val);
+      document.getElementById('volLabel').textContent = Math.round(val * 100) + '%';
+    }
+
+    function toggleRain() {
+      ensureAudio();
+      if (rainNode) {
+        rainNode.stop(); rainNode = null;
+        document.getElementById('mixerRainState').textContent = 'OFF';
+        return;
+      }
+      const bufferSize = audioCtx.sampleRate * 2;
+      const buffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
+      const data = buffer.getChannelData(0);
+      for (let i = 0; i < bufferSize; i++) data[i] = (Math.random() * 2 - 1) * 0.12;
+      const src = audioCtx.createBufferSource();
+      src.buffer = buffer; src.loop = true;
+      const filter = audioCtx.createBiquadFilter();
+      filter.type = 'lowpass'; filter.frequency.value = 850;
+      src.connect(filter); filter.connect(masterGain);
+      src.start();
+      rainNode = src;
+      document.getElementById('mixerRainState').textContent = 'ON ♪';
+    }
+
+    function togglePurr() {
+      ensureAudio();
+      if (purrNode) {
+        purrNode.osc.stop(); purrNode.lfo.stop(); purrNode = null;
+        document.getElementById('mixerPurrState').textContent = 'OFF';
+        return;
+      }
+      const osc = audioCtx.createOscillator();
+      const lfo = audioCtx.createOscillator();
+      const lfoGain = audioCtx.createGain();
+      const gain = audioCtx.createGain();
+      osc.type = 'triangle'; osc.frequency.value = 26;
+      lfo.frequency.value = 2.2; lfoGain.gain.value = 0.08; gain.gain.value = 0.08;
+      lfo.connect(lfoGain); lfoGain.connect(gain.gain);
+      osc.connect(gain); gain.connect(masterGain);
+      osc.start(); lfo.start();
+      purrNode = { osc, lfo };
+      document.getElementById('mixerPurrState').textContent = 'ON ♪';
+    }
+  </script>
+</body>
+</html>
